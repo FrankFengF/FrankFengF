@@ -33,7 +33,7 @@ This project supports thesis research on peptide representation learning and dow
 
 ### 🎬 ScriptCue: Engagement-Guided Short-Form Video Script Generation
 **LLM · Recommendation · MLOps**  
-Built a team application (AC215) that turns a one-sentence campaign brief into three short-video scripts with an open LLM,
+Built a team application that turns a one-sentence campaign brief into three short-video scripts with an open LLM,
 then scores and ranks them with an engagement model trained on 8,919 real TikTok videos. Deployed on Google Kubernetes Engine with CI/CD.  
 🔗 [View Project](https://github.com/FrankFengF/AC215_Toktik)
 
