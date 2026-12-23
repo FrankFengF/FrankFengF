@@ -31,6 +31,22 @@ This project supports thesis research on peptide representation learning and dow
 
 ---
 
+### 🎬 ScriptCue: Engagement-Guided Short-Form Video Script Generation
+**LLM · Recommendation · MLOps**  
+Built a team application (AC215) that turns a one-sentence campaign brief into three short-video scripts with an open LLM,
+then scores and ranks them with an engagement model trained on 8,919 real TikTok videos. Deployed on Google Kubernetes Engine with CI/CD.  
+🔗 [View Project](https://github.com/FrankFengF/AC215_Toktik)
+
+---
+
+### 🧪 Antibody Signals Beyond Age and Sex Across Diseases
+**Biostatistics · Machine Learning · Proteomics**  
+Master's thesis project on plasma IgG antibody profiles (MIPSA) from Mass General Brigham Biobank. For each disease, measured the gain in
+cross-validated AUC from antibody features over an age-and-sex baseline, then identified the proteins driving the gains.  
+🔗 [View Project](https://github.com/FrankFengF/antibody_signal_across_diseases)
+
+---
+
 ### 💊 Drug-Drug Interaction Prediction
 **Machine Learning · Healthcare · Bioinformatics**  
 Developed similarity-based machine learning models to predict drug–drug interactions
